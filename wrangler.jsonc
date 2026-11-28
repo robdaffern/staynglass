@@ -1,0 +1,13 @@
+{
+  "name": "ancient-band-ce68",
+  "compatibility_date": "2026-11-28",
+  "assets": {
+    "directory": "./public"
+  },
+  "routes": [
+    {
+      "pattern": "staynglass.com",
+      "custom_domain": true
+    }
+  ]
+}
